@@ -8,7 +8,7 @@ The user can access the latest snapshot of current CO2 levels and get an indicat
 ### [Historical CO2 Levels](https://github.com/emilieanthony/senzr/milestone/2)
 The user will be able to see historical visualized data of CO2 levels.
 
-### Notifications
+### [Notifications](https://github.com/emilieanthony/senzr/milestone/3)
 The user gets notified when CO2 reaches critical levels.
 
 ### Log in
