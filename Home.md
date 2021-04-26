@@ -2,7 +2,7 @@
 
 ## Features
 
-### Snapshot CO2 level
+### [Snapshot CO2 Level](https://github.com/emilieanthony/senzr/milestone/1)
 The user can access the latest snapshot of current CO2 levels and get an indication of how much CO2 is currently in the room.
 
 ### Historical CO2 levels
