@@ -11,7 +11,7 @@ The user will be able to see historical visualized data of CO2 levels.
 ### [Notifications](https://github.com/emilieanthony/senzr/milestone/3)
 The user gets notified when CO2 reaches critical levels.
 
-### [Log in](https://github.com/emilieanthony/senzr/milestone/4)
+### [User Account](https://github.com/emilieanthony/senzr/milestone/4)
 The user can log in to the app via a Google account.
 
 ## Enablers
