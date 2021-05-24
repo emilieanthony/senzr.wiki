@@ -13,3 +13,17 @@ The user gets notified when CO2 reaches critical levels.
 
 ### [Log in](https://github.com/emilieanthony/senzr/milestone/4)
 The user can log in to the app via a Google account.
+
+## Enablers
+
+### Initial setup of API
+### API Cloud pubsub subscription
+### API Database setup and migrations
+
+### Collect data from the sensor
+- Collect data every five seconds
+- Measures co2, humidity and temperature
+### Configure third party software
+### Raspberry Pi Cloud pubsub publish
+### Calibrate sensor
+
