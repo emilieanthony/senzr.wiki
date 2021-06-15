@@ -12,4 +12,4 @@ This feature enables the user to switch between dark and light mode.
 - Related user stories will be shown here soon.
 
 #### Milestone
-- [Milestone - Dark ode](https://github.com/emilieanthony/senzr/milestone/6)
+- [Milestone - Dark Mode](https://github.com/emilieanthony/senzr/milestone/7)
