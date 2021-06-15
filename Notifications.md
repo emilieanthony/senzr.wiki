@@ -1,4 +1,4 @@
-The user gets notified when CO2 reaches critical levels.
+The user gets notified when CO² reaches critical levels.
 
 ## Requirements
 #### Functional requirements
