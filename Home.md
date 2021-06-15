@@ -31,6 +31,11 @@ In this section, you will find more information about how the backend is set up.
 ### Resources
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [Raspberry Pi](https://www.raspberrypi.org/)
+- [Golang](https://golang.org/)
+- [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)
+- [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
+- [JavaScript](https://www.javascript.com/)
+- [Figma](https://www.figma.com/)
 
 ## User Interface Design
 - [Design](https://github.com/emilieanthony/senzr/wiki/User-Interface-Design)
