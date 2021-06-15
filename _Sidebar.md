@@ -5,6 +5,7 @@
 * [Historical CO² Levels](https://github.com/emilieanthony/senzr/wiki/Historical-CO%C2%B2-Levels)
 * [Notifications](https://github.com/emilieanthony/senzr/wiki/Notifications)
 * [User Account](https://github.com/emilieanthony/senzr/wiki/User-Account)
+* [Dark Mode](https://github.com/emilieanthony/senzr/wiki/Dark-Mode)
 
 
 # Technical information
