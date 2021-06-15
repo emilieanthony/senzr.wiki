@@ -16,7 +16,7 @@ The user can log in to the app via a Google account.
 
 ## Technical Information and Architecture
 
-### Architecture
+### [Architecture](https://github.com/emilieanthony/senzr/wiki/Architecture)
 
 ### Initial setup of API
 
