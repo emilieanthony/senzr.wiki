@@ -11,3 +11,4 @@
 * [Architecture](https://github.com/emilieanthony/senzr/wiki/Architecture)
 
 # User Interface Design
+* [Design](https://github.com/emilieanthony/senzr/wiki/User-Interface-Design)
