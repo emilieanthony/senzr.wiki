@@ -14,7 +14,7 @@ The user gets notified when CO2 reaches critical levels.
 ### [User Account](https://github.com/emilieanthony/senzr/wiki/User-Account)
 The user can log in to the app via a Google account.
 
-## Technical information and architecture
+## Technical Information and Architecture
 
 ### Architecture
 
