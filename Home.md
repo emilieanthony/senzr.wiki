@@ -16,7 +16,7 @@ The user can log in to the app via a Google account.
 
 ## Technical information and architecture
 
-## Architecture
+### Architecture
 
 ### Initial setup of API
 
