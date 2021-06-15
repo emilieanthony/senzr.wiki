@@ -1,6 +1,11 @@
 # Overview
 * [Home](https://github.com/emilieanthony/senzr/wiki)
 # Features
+* [Snapshot CO² Level](https://github.com/emilieanthony/senzr/wiki/Snapshot-CO%C2%B2-Level)
+* [Historical CO² Levels](https://github.com/emilieanthony/senzr/wiki/Historical-CO%C2%B2-Levels)
+* [Notifications](https://github.com/emilieanthony/senzr/wiki/Notifications)
+* [User Account](https://github.com/emilieanthony/senzr/wiki/User-Account)
+
 
 # Technical information
 * [Architecture](https://github.com/emilieanthony/senzr/wiki/Architecture)
