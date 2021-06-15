@@ -10,6 +10,7 @@
 # Technical information
 * [Architecture](https://github.com/emilieanthony/senzr/wiki/Architecture)
 * [Frontend](https://github.com/emilieanthony/senzr/wiki/Frontend)
+* [Backend](https://github.com/emilieanthony/senzr/wiki/Backend)
 
 # User Interface Design
 * [Design](https://github.com/emilieanthony/senzr/wiki/User-Interface-Design)
