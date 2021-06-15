@@ -14,7 +14,9 @@ The user gets notified when CO2 reaches critical levels.
 ### [User Account](https://github.com/emilieanthony/senzr/wiki/User-Account)
 The user can log in to the app via a Google account.
 
-## Technical information
+## Technical information and architecture
+
+## Architecture
 
 ### Initial setup of API
 
@@ -34,4 +36,7 @@ The user can log in to the app via a Google account.
 
 ### Frontend
 The frontend is builtt by using HTML, CSS and Javascript.
+
+
+
 
