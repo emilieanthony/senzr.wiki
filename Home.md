@@ -37,6 +37,8 @@ The user can log in to the app via a Google account.
 ### [Frontend](https://github.com/emilieanthony/senzr/wiki/Frontend)
 The frontend is built by using HTML, CSS and Javascript.
 
+### [Backend](https://github.com/emilieanthony/senzr/wiki/Backend)
+
 
 
 
