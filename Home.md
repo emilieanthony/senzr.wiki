@@ -14,7 +14,7 @@ The user gets notified when CO² reaches critical levels.
 ### [User Account](https://github.com/emilieanthony/senzr/wiki/User-Account)
 The user can log in to the app via a Google account.
 
-### [Dark Mode] (https://github.com/emilieanthony/senzr/wiki/Dark-Mode)
+### [Dark Mode](https://github.com/emilieanthony/senzr/wiki/Dark-Mode)
 The user can switch between dark and light mode.
 
 ## Technical Information and Architecture
