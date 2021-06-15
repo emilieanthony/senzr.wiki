@@ -1,4 +1,4 @@
-This feature enables the user to access the latest snapshot of current CO2 levels. The information provided gives an indication of how much CO2 is currently in a room.
+This feature enables the user to access the latest snapshot of current CO² levels. The information provided gives an indication of how much CO2 is currently in a room.
 
 ## Requirements
 #### Functional requirements
@@ -12,4 +12,4 @@ This feature enables the user to access the latest snapshot of current CO2 level
 - Related user stories will be shown here soon.
 
 #### Milestone
-- [Milestone - Snapshot CO2 Level](https://github.com/emilieanthony/senzr/milestone/1)
+- [Milestone - Snapshot CO² Level](https://github.com/emilieanthony/senzr/milestone/1)
