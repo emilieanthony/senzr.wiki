@@ -36,6 +36,9 @@ In this section, you will find more information about how the backend is set up.
 - [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 - [JavaScript](https://www.javascript.com/)
 - [Figma](https://www.figma.com/)
+- [DevDocs](https://devdocs.io/)
+- [Favicon](https://www.favicon.cc/)
+- [Google Fonts](https://fonts.google.com/)
 
 ## User Interface Design
 - [Design](https://github.com/emilieanthony/senzr/wiki/User-Interface-Design)
