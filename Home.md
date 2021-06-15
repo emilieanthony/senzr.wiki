@@ -34,8 +34,8 @@ The user can log in to the app via a Google account.
 
 ### Calibrate sensor
 
-### Frontend
-The frontend is builtt by using HTML, CSS and Javascript.
+### [Frontend](https://github.com/emilieanthony/senzr/wiki/Frontend)
+The frontend is built by using HTML, CSS and Javascript.
 
 
 
