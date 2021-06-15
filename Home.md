@@ -17,12 +17,13 @@ The user can log in to the app via a Google account.
 ## Technical Information and Architecture
 
 ### [Architecture](https://github.com/emilieanthony/senzr/wiki/Architecture)
+You can read more about the architecture under this section.
 
 ### [Frontend](https://github.com/emilieanthony/senzr/wiki/Frontend)
 The frontend is built by using HTML, CSS and Javascript.
 
 ### [Backend](https://github.com/emilieanthony/senzr/wiki/Backend)
-
+In this section, you will find more information about how the backend is setup.
 
 
 
