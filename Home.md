@@ -32,5 +32,8 @@ In this section, you will find more information about how the backend is set up.
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [Raspberry Pi](https://www.raspberrypi.org/)
 
+## User Interface Design
+- [Design](https://github.com/emilieanthony/senzr/wiki/User-Interface-Design)
+
 
 
