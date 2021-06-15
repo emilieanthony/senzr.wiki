@@ -9,3 +9,5 @@
 
 # Technical information
 * [Architecture](https://github.com/emilieanthony/senzr/wiki/Architecture)
+
+# User Interface Design
