@@ -23,7 +23,11 @@ You can read more about the architecture under this section.
 The frontend is built by using HTML, CSS and Javascript.
 
 ### [Backend](https://github.com/emilieanthony/senzr/wiki/Backend)
-In this section, you will find more information about how the backend is setup.
+In this section, you will find more information about how the backend is set up.
+
+### Resources
+- [Visual Studio Code](https://code.visualstudio.com/)
+- [Raspberry Pi](https://www.raspberrypi.org/)
 
 
 
