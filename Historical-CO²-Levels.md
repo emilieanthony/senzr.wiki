@@ -1,4 +1,4 @@
-The user will be able to see historical visualized data of CO2 levels.
+The user will be able to see historical visualized data of CO² levels.
 
 ## Requirements
 #### Functional requirements
@@ -12,4 +12,4 @@ The user will be able to see historical visualized data of CO2 levels.
 - Related user stories will be shown here soon.
 
 #### Milestone
-- [Milestone - Historical CO2 Levels](https://github.com/emilieanthony/senzr/milestone/2)
+- [Milestone - Historical CO² Levels](https://github.com/emilieanthony/senzr/milestone/2)
