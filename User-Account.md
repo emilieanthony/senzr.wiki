@@ -4,6 +4,7 @@ The user can log in to the app via a Google account.
 #### Functional requirements
 - The system should allow the user to sign in.
 - The system should allow the user to sign out.
+- The system should enable login via Google.
 
 
 #### Non-functional requirements
