@@ -2,10 +2,12 @@ The user can log in to the app via a Google account.
 
 ## Requirements
 #### Functional requirements
-- Functional requirements will be shown here soon.
+- The system should allow the user to sign in.
+- The system should allow the user to sign out.
+
 
 #### Non-functional requirements
-- Non-functional requirements will be shown here soon.
+- The system should only allow authorized users to log in.
 
 ## Related user stories and milestone
 #### User stories
